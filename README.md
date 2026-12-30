@@ -97,3 +97,31 @@ This is a single-process demonstration with no user accounts, key vault, rate li
 
 
 
+---
+
+## 📸 Application Screenshots
+
+### 1. Homepage
+The main interface of SecureX.
+
+![SecureX Homepage](screenshots/homepage.png)
+
+### 2. Message Encryption
+Interface for encrypting confidential messages.
+
+![Encryption](screenshots/encryption.png)
+
+### 3. Image Steganography
+Hiding encrypted messages inside images using LSB steganography.
+
+![Steganography](screenshots/steganography.png)
+
+### 4. Message Decryption
+Extracting and decrypting hidden messages.
+
+![Decryption](screenshots/decryption.png)
+
+### 5. RSA Key Management
+Interface for managing RSA encryption keys.
+
+![RSA Keys](screenshots/rsa-keys.png)
